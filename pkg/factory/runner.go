@@ -14,7 +14,7 @@ import (
 	"github.com/bborbe/security-review-agent/pkg/git"
 	"github.com/bborbe/security-review-agent/pkg/githubauth"
 	libtime "github.com/bborbe/time"
-	"github.com/bborbe/vault-cli/pkg/domain"
+	"github.com/bborbe/vault/pkg/domain"
 	"github.com/golang/glog"
 )
 

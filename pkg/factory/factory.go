@@ -19,7 +19,7 @@ import (
 	"github.com/bborbe/security-review-agent/pkg/git"
 	"github.com/bborbe/security-review-agent/pkg/prompts"
 	libtime "github.com/bborbe/time"
-	domain "github.com/bborbe/vault-cli/pkg/domain"
+	domain "github.com/bborbe/vault/pkg/domain"
 )
 
 const serviceName = "maintainer-agent-security-reviewer"
