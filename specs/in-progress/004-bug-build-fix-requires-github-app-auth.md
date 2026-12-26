@@ -1,8 +1,9 @@
 ---
-status: prompted
+status: verifying
 approved: "2026-09-17T19:03:27Z"
 generating: "2026-09-17T19:04:29Z"
 prompted: "2026-09-17T19:15:31Z"
+verifying: "2026-12-26T00:45:47Z"
 branch: dark-factory/bug-build-fix-requires-github-app-auth
 ---
 
